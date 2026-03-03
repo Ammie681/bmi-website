@@ -1,0 +1,223 @@
+/* Mobile responsive foundation */
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Better mobile text scaling */
+h1 { font-size: 26px; }
+h2 { font-size: 22px; }
+h3 { font-size: 18px; }
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    input {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+}
+
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border: 2px solid #2e7d32;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #2e7d32;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #2e7d32;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+p {
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+.button-group button {
+    margin-top: 12px;
+}
+/* Dashboard panel */
+#dashboard {
+
+    position: fixed;
+    top: 0;
+    left: -280px;
+
+    width: 280px;
+    height: 100%;
+
+    background: #ffffff;
+
+    border-right: 2px solid #2e7d32;
+
+    padding: 20px;
+
+    transition: left 0.3s ease;
+
+    overflow-y: auto;
+
+    z-index: 1000;
+}
+
+/* Dashboard open state */
+#dashboard.open {
+    left: 0;
+}
+
+/* Dashboard toggle arrow */
+#dashboardToggle {
+
+    position: fixed;
+
+    left: 10px;
+    top: 20px;
+
+    background: #2e7d32;
+    color: white;
+
+    padding: 10px 14px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    z-index: 1100;
+
+    font-size: 14px;
+
+    transition: transform 0.2s ease;
+}
+
+#dashboardToggle:hover {
+    transform: scale(1.05);
+}
+
+/* History items */
+.historyItem {
+
+    border-bottom: 1px solid #ddd;
+
+    padding: 8px 0;
+
+    font-size: 14px;
+}
+/* Dashboard panel */
+#dashboard {
+    position: fixed;
+    top: 0;
+    left: -280px;
+    width: 280px;
+    height: 100%;
+    background: #fff;
+    border-right: 2px solid #2e7d32;
+    padding: 20px;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+#dashboard.open {
+    left: 0;
+}
+
+/* Dashboard toggle button */
+#dashboardToggle {
+    position: fixed;
+    left: 10px;
+    top: 20px;
+    background: #2e7d32;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 1100;
+    font-size: 14px;
+    transition: transform 0.2s ease;
+}
+
+#dashboardToggle:hover {
+    transform: scale(1.05);
+}
+
+/* History item styling */
+.historyItem {
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+/* Profile summary text */
+#dashProfileBMI {
+    font-size: 14px;
+    margin-top: 10px;
+}
+/* Empty history message styling */
+#historyList p {
+    font-style: italic;
+    color: #555;
+}
+#dashboard {
+    max-width: 80%;
+}

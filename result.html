@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Result | BMI Checker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- Slide-out Dashboard -->
+<div id="dashboard">
+    <h3>Dashboard</h3>
+    <p id="dashDisplayName"></p>
+    <button onclick="logout()">Logout</button>
+    <button onclick="goToHistory()">History</button>
+    <h4>Profile Summary</h4>
+    <p id="dashProfileBMI"></p>
+</div>
+
+<!-- Toggle Button -->
+<div id="dashboardToggle" onclick="toggleDashboard()">☰ Dashboard</div>
+<!-- Toggle Button -->
+<div id="dashboardToggle" onclick="toggleDashboard()">☰ Dashboard</div>
+
+<div class="container">
+    <h2>Your BMI Result</h2>
+<h3 id="resultGreeting"></h3>
+    <h4 id="category"></h4>
+
+    <p id="bmiValue"></p>
+
+    <p id="encouragement"></p>
+
+
+<div class="button-group">
+    <button onclick="goBack()">check again</button>
+     
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>

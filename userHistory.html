@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My History | BMI Checker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Slide-out Dashboard -->
+<div id="dashboard">
+    <h3>Dashboard</h3>
+    <p id="dashDisplayName"></p>
+    <button onclick="logout()">Logout</button>
+    <button onclick="goToHistory()">History</button>
+    <h4>Profile Summary</h4>
+    <p id="dashProfileBMI"></p>
+</div>
+
+<!-- Toggle Button -->
+<div id="dashboardToggle" onclick="toggleDashboard()">☰ Dashboard</div>
+<div class="container">
+    <h2>My BMI History</h2>
+    <div id="historyList"></div>
+    <button onclick="goBack()">Check Again</button>
+</div>
+
+<script src="script.js"></script>
+<script>
+let username = localStorage.getItem("username");
+let historyKey = "history_" + username;
+let history = JSON.parse(localStorage.getItem(historyKey)) || [];
+
+let historyHTML = "";
+for (let i = history.length - 1; i >= 0; i--) {
+    historyHTML += `<div class='historyItem'>
+        BMI: ${history[i].bmi} (${history[i].category})<br>
+        <small>${history[i].date}</small>
+    </div>`;
+}
+document.getElementById("historyList").innerHTML = historyHTML;
+</script>
+</body>
+</html>
